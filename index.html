@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Toggle BG</title>
+
+        <style>
+             body {
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            transition: background-image 0.5s ease;
+        }
+        </style>
+
+    </head>
+    <body>
+
+        <img id="photo" src="https://tse3.mm.bing.net/th/id/OIP.QZB4b7Bm0IpH0e6a9CWXYwHaDt?pid=Api&P=0&h=180" alt="">
+        <button id="btn">Next</button>
+
+        <script>
+            const btn = document.getElementById("btn");
+            let photo = document.getElementById("photo"); 
+            let isFirstImage = true;
+            btn.addEventListener("click",function(event){
+
+                event.preventDefault();
+                if(isFirstImage){
+                document.body.style.backgroundImage = "url('https://tse1.mm.bing.net/th/id/OIP.uoeJXNJIbKGY8pZdwFz3qwHaDt?pid=Api&P=0&h=180')";
+                }else{
+                document.body.style.backgroundImage = "url('https://tse3.mm.bing.net/th/id/OIP.QZB4b7Bm0IpH0e6a9CWXYwHaDt?pid=Api&P=0&h=180')";
+                }
+                isFirstImage = !isFirstImage;
+
+            })
+        </script>
+    </body>
+</html>
